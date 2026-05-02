@@ -13,7 +13,7 @@ if not TOKEN:
     print("Please set the DISCORD_BOT_TOKEN secret in Replit Secrets.", file=sys.stderr)
     sys.exit(1)
 
-DB_PATH = os.getenv("DB_PATH", "bot/gamba.db")
+DB_PATH = os.getenv("DB_PATH", "gamba.db")
 
 intents = discord.Intents.default()
 intents.message_content = True
